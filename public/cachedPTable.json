@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-08T09:59:06.495Z",
+  "lastUpdated": "2026-11-15T10:33:38.064Z",
   "data": [
     {
       "providerUrl": "https://cmr-optimade.fysik.dtu.dk",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.542657248
+      "avgTimePerRequest": 0.6021641525
     },
     {
       "providerUrl": "https://aflow.org/API/optimade/",
@@ -131,7 +131,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 15.5829177815
+      "avgTimePerRequest": 15.510193871000002
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/archive/ed-g2",
@@ -256,7 +256,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.25667728049999994
+      "avgTimePerRequest": 0.25072472500000004
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/archive/1z-pd",
@@ -381,7 +381,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.1462559390000001
+      "avgTimePerRequest": 0.11851220999999987
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/mc3d-pbe-v1",
@@ -506,7 +506,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.22174330450000002
+      "avgTimePerRequest": 0.12105894950000015
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/archive/m0-zg",
@@ -631,7 +631,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.2482335360000002
+      "avgTimePerRequest": 0.11809940199999983
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/mc3d-pbesol-v1",
@@ -756,7 +756,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.2175579630000002
+      "avgTimePerRequest": 0.11886757299999999
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/mc3d-pbesol-v2",
@@ -881,7 +881,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.213113206
+      "avgTimePerRequest": 0.12072243750000007
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/mc2d",
@@ -1006,7 +1006,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.14120970599999988
+      "avgTimePerRequest": 0.11559559799999988
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/2dtopo",
@@ -1131,7 +1131,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.13739044833333325
+      "avgTimePerRequest": 0.11811819433333343
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/pyrene-mofs",
@@ -1256,7 +1256,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.14044920233333325
+      "avgTimePerRequest": 0.12061179899999995
     },
     {
       "providerUrl": "http://mpddoptimade.phaseslab.org",
@@ -1381,7 +1381,7 @@
         "No": true,
         "Lr": true
       },
-      "avgTimePerRequest": 9.077024924
+      "avgTimePerRequest": 6.6984541570000005
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/curated-cofs",
@@ -1506,7 +1506,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.14710684250000008
+      "avgTimePerRequest": 0.12079121175
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/stoceriaitf",
@@ -1631,7 +1631,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.13732041700000014
+      "avgTimePerRequest": 0.12079006449999997
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/autowannier",
@@ -1756,7 +1756,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.1405293459999998
+      "avgTimePerRequest": 0.12078012050000006
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/main/tin-antimony-sulfoiodide",
@@ -1881,7 +1881,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.13881305150000003
+      "avgTimePerRequest": 0.12098387924999997
     },
     {
       "providerUrl": "https://nomad-lab.eu/prod/v1/optimade/",
@@ -2006,7 +2006,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 2.1325865916
+      "avgTimePerRequest": 1.7263454144
     },
     {
       "providerUrl": "https://optimade.odbx.science",
@@ -2131,14 +2131,14 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.43568182925
+      "avgTimePerRequest": 0.5172934905000002
     },
     {
       "providerUrl": "https://api.mpds.io",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.28364288750000005
+      "avgTimePerRequest": 0.36627584375000005
     },
     {
       "providerUrl": "https://optimade.materialsproject.org",
@@ -2263,21 +2263,21 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 1.401455037
+      "avgTimePerRequest": 1.335603735
     },
     {
       "providerUrl": "http://mpod_optimade.cimav.edu.mx",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 10.448415171250002
+      "avgTimePerRequest": 10.437036876
     },
     {
       "providerUrl": "https://oqmd.org/optimade/",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.07167143975
+      "avgTimePerRequest": 37.367374999
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/archive/jk-9v",
@@ -2402,14 +2402,14 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.15151529633333333
+      "avgTimePerRequest": 0.1184041063333334
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/pchprop",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.44409043524999925
+      "avgTimePerRequest": 0.4652383710000004
     },
     {
       "providerUrl": "https://optimade.materialscloud.org/archive/zt-z4",
@@ -2534,7 +2534,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.17628344100000004
+      "avgTimePerRequest": 0.11837912799999988
     },
     {
       "providerUrl": "https://alexandria.icams.rub.de/pbesol",
@@ -2659,7 +2659,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 2.8435335489999995
+      "avgTimePerRequest": 2.349874108
     },
     {
       "providerUrl": "https://optimade-misc.odbx.science",
@@ -2784,7 +2784,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 1.0218956169999993
+      "avgTimePerRequest": 1.0969214509999996
     },
     {
       "providerUrl": "http://optimade.2dmatpedia.org",
@@ -2909,7 +2909,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.679817774000001
+      "avgTimePerRequest": 0.6703798850000002
     },
     {
       "providerUrl": "https://www.crystallography.net/tcod/optimade",
@@ -3034,7 +3034,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 5.942371478999999
+      "avgTimePerRequest": 4.893621278999999
     },
     {
       "providerUrl": "https://optimade-gnome.odbx.science",
@@ -3159,7 +3159,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 2.819991736
+      "avgTimePerRequest": 3.031421443
     },
     {
       "providerUrl": "https://www.crystallography.net/cod/optimade",
@@ -3284,7 +3284,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 6.7749168079999995
+      "avgTimePerRequest": 6.948308523
     },
     {
       "providerUrl": "http://optimade.openmaterialsdb.se",
@@ -3409,7 +3409,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.7806951949999993
+      "avgTimePerRequest": 0.7598454460000003
     },
     {
       "providerUrl": "https://jarvis.nist.gov/optimade/jarvisdft",
@@ -3534,7 +3534,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 3.9477707520000003
+      "avgTimePerRequest": 2.877883884000001
     },
     {
       "providerUrl": "https://alexandria.icams.rub.de/pbe",
@@ -3659,7 +3659,7 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 23.956001976
+      "avgTimePerRequest": 0.7583377020000003
     },
     {
       "providerUrl": "https://optimade.matterverse.ai",
@@ -3784,77 +3784,77 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 30.085801863500002
+      "avgTimePerRequest": 30.144489191
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/afmdb",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.1635881732500002
+      "avgTimePerRequest": 0.17691123449999988
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/benchmarkset1500",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14961874375000025
+      "avgTimePerRequest": 0.17172998074999987
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/biosimdb",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14615999825000017
+      "avgTimePerRequest": 0.1829108442500001
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/cathub-datasets",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.15557437325
+      "avgTimePerRequest": 0.18361240450000013
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/cathub-publications",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14681987625000012
+      "avgTimePerRequest": 0.1639027122499997
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/chemotion",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.19217642150000028
+      "avgTimePerRequest": 0.1973980122500002
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/data-to-knowledge",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14857155075000036
+      "avgTimePerRequest": 0.17445313924999983
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/simpnmr-db",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.15809072924999965
+      "avgTimePerRequest": 0.16251066799999989
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/stfc-open",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14610946450000029
+      "avgTimePerRequest": 0.17578495999999996
     },
     {
       "providerUrl": "https://atomgpt.org/optimade/v1",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.056869508499999936
+      "avgTimePerRequest": 0.08229284700000017
     },
     {
       "providerUrl": "https://altermagnets.anyterial.se/optimade/amdb",
@@ -3979,28 +3979,28 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.8762169626666667
+      "avgTimePerRequest": 1.0124004836666658
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/ai-ready-datasets",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.3620859692500003
+      "avgTimePerRequest": 0.4950979474999999
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/flow-battery",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14841939
+      "avgTimePerRequest": 0.17842349675000013
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/orkim",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.17393403475000013
+      "avgTimePerRequest": 0.1938533809999999
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/project-m",
@@ -4125,14 +4125,14 @@
         "No": false,
         "Lr": false
       },
-      "avgTimePerRequest": 0.16296687339285706
+      "avgTimePerRequest": 0.17105231299999923
     },
     {
       "providerUrl": "https://index.psdi.ac.uk/optimade/tem-particlesdb",
       "ptable": {
         "all": false
       },
-      "avgTimePerRequest": 0.14827153275000002
+      "avgTimePerRequest": 0.1601448232499997
     }
   ]
 }
