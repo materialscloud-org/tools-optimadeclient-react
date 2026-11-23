@@ -13,30 +13,23 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@anywidget/react": "^0.2.0",
-    "@emotion/react": "^11.14.0",
-    "@emotion/styled": "^11.14.1",
     "@mui/material": "^9.1.1",
     "@tanstack/react-query": "^5.90.19",
     "framer-motion": "^12.23.19",
-    "gl-matrix": "^3.4.4",
-    "lodash.debounce": "^4.0.8",
     "matsci-parse": "0.16.4",
     "mc-periodic-table": "^0.2.1",
     "mc-react-header": "^0.7.2",
-    "mc-react-library": "^0.5.0",
     "mc-react-structure-visualizer": "^0.11.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-json-view-lite": "^2.5.0",
-    "react-range": "^1.10.0",
     "react-router-dom": "^7.12.0",
     "smiles-drawer": "^2.1.7"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.16",
     "@vitejs/plugin-react": "^5.0.0",
-    "oxlint": "^1.86.0",
+    "oxlint": "^1.89.0",
     "rollup-plugin-visualizer": "^7.0.1",
     "tailwindcss": "^4.1.16",
     "vite": "^7.1.2"

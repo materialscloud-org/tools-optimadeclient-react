@@ -20,7 +20,7 @@ export default function OptimadeParentInfo({ provider, providers }) {
       </div>
     );
 
-  const { name, description, homepage, base_url, ...otherAttrs } =
+  const { name, description, homepage, base_url } =
     fullProvider.attributes ?? {};
 
   return (

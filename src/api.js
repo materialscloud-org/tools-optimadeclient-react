@@ -130,7 +130,7 @@ export async function getStructures({
   let baseData;
   try {
     baseData = await fetchWithCorsFallback(baseUrl, corsProxies);
-  } catch (err) {
+  } catch {
     throw new Error("Failed to fetch base structures");
   }
 
@@ -155,7 +155,7 @@ export async function getStructures({
   let fieldsData;
   try {
     fieldsData = await fetchWithCorsFallback(fieldsUrl, corsProxies);
-  } catch (err) {
+  } catch {
     console.warn("Failed to fetch missing fields, returning base response");
     return baseData;
   }
@@ -286,7 +286,7 @@ export async function getPTablePopulation({
       if (!res.ok) return false;
       const json = await res.json();
       return json.data && json.data.length > 0;
-    } catch (err) {
+    } catch {
       console.warn(
         `Batch query failed on ${providerUrl}: [${syms.join(", ")}]`,
       );

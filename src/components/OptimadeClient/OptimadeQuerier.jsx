@@ -134,7 +134,6 @@ export function OptimadeQuerier({
     data: resultsData,
     isLoading,
     isError,
-    error,
   } = useQuery({
     queryKey: [
       "structures",
